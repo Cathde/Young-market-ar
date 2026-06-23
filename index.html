@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17130f" />
+    <link rel="icon" href="data:," />
+    <title>今天你要买什么菜？</title>
+  </head>
+  <body>
+    <main class="app" aria-live="polite">
+      <section class="stage" id="stage">
+        <video id="camera" playsinline muted></video>
+        <canvas id="scene" aria-label="实时摄像头今日买菜推荐画面"></canvas>
+
+        <header class="masthead" aria-hidden="true">
+          <span class="issue">MARKET DAILY / 06.20</span>
+          <h1>今天你要<br />买什么菜？</h1>
+        </header>
+
+        <div class="waiting" id="waiting" aria-hidden="false">
+          <span class="waiting-mark"></span>
+          <p>站进画面，看看今天买什么</p>
+        </div>
+
+        <div class="startup" id="startup">
+          <div class="startup-paper">
+            <span class="kicker">TODAY'S MARKET LIST</span>
+            <h2>今天你要<br />买什么菜？</h2>
+            <button id="startButton" type="button">打开摄像头</button>
+            <p id="startupStatus">画面只在本机处理</p>
+          </div>
+        </div>
+
+        <div class="loading" id="loading" hidden>
+          <span></span>
+          <p>正在准备今日菜篮</p>
+        </div>
+
+        <div class="edge edge-top" aria-hidden="true"></div>
+        <div class="edge edge-bottom" aria-hidden="true"></div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
